@@ -1,0 +1,452 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+  background-color: aliceblue;
+}
+h1{
+  font-size: 32px;
+  font-weight: 800;
+}
+p {
+  font-size: 14px;
+  color: rgb(164, 158, 158);
+}
+
+
+html {
+    scroll-behavior: smooth;
+  }
+
+
+
+header{
+  height: 55px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color:white;
+  background-color: rgb(46, 7, 46);
+  border-bottom: 1px solid rgb(219, 209, 209);
+  padding: 8px 16px;
+}
+nav{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+nav a{
+  font-size: 12px;
+  text-decoration: none;
+  color: white;
+}
+.profile{
+  display: flex;
+  align-items: center;
+}
+.profile img{
+  width: 30px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.contact-us{
+  background-color: rgb(92, 92, 245);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+
+
+
+.home{
+  display: flex;
+  margin-top: 20px;
+  margin-bottom: 100px;
+}
+.photo{
+  width: 50%;
+  text-align: center;
+}
+.photo img{
+  border: 13px solid rgb(92, 92, 245);
+  border-radius: 10px;
+  max-width: 50%;
+  margin: auto;
+}
+.introduction{
+  width: 50%;
+}
+.introduction img{
+  width: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.introduction h1{
+  margin-bottom: 10px;
+  text-wrap: wrap;
+}
+.btns{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.btns .btn1{
+  background-color: rgb(92, 92, 245);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  padding: 8px 12px;
+  margin-top: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.btns .btn2{
+  border: 1px solid rgb(209, 204, 204);
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 12px;
+  margin-top: 20px;
+}
+
+
+.text{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+.journey{
+  display: flex;
+  gap: 50px;
+}
+.journey .left{
+  width: 50%;
+  padding-left: 20px;
+}
+.journey .left h3{
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.projs{
+  display: flex;
+  gap: 10px;
+}
+.projs div{
+  background-color: aliceblue;
+  border: 1px solid rgb(198, 195, 195);
+  padding: 10px 20px;
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 5px;
+
+}
+
+
+
+.right{
+}
+.right h3, h5{
+  margin: 10px;
+}
+.front, .back, .tools{
+  display: flex;
+  justify-content: space-between;
+}
+.front div{
+  background-color: rgb(92, 92, 245);
+  color: white;
+  border-radius: 12px;
+  padding: 0 12px;
+  font-size: 14px;
+  margin: 10px 6px;
+}
+.back div{
+  background-color: rgb(253, 69, 69);
+  color: white;
+  border-radius: 12px;
+  padding: 0 12px;
+  font-size: 14px;
+  margin: 10px 6px;
+}
+.tools div{
+  background-color: rgb(141, 67, 141);
+  color: white;
+  border-radius: 12px;
+  padding: 0 12px;
+  font-size: 14px;
+  margin: 10px 6px;
+}
+
+
+
+
+
+
+
+.projects{
+  margin-bottom: 50px;
+  background-color: azure;
+}
+.cards{
+  display: flex;
+  gap: 30px;
+  flex-direction: row;
+  margin-bottom: 25px;
+}
+.cards h4{
+  margin-bottom: 10px;
+}
+.tit{
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.card1, .card2, .card3, .card4, .card5, .card6{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+.card1, .card3, .card5{
+  margin-left: 30px;
+}
+.card2, .card4, .card6{
+  margin-right: 30px;
+}
+.card1 .tit{
+  background-color: blue;
+}
+.card2 .tit{
+  background-color: rgb(15, 122, 15);
+}
+.card3 .tit{
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+}
+.card4 .tit{
+  background-color: red;
+  font-size: 20px;
+}
+.card5 .tit{
+  background-color: blueviolet;
+}
+.card6 .tit{
+  background-color: gray;
+}
+.cardinfo{
+  border: 1px solid gray;
+}
+.info{
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+.languages{
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+.languages div{
+  background-color: cyan;
+  border-radius: 4px;
+  padding: 0 5px;
+  font-size: 10px;
+}
+.view-btns{
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+.view-btns .btn1{
+  background-color: blue;
+  color: white;
+  padding: 2px 7px;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+.view-btns .btn2{
+  border: 1px solid gray;
+  color: black;
+  padding: 2px 7px;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+.projects .text{
+  margin-top: 50px;
+}
+.view-projects{
+  text-align: center;
+  padding-bottom: 40px;
+}
+.view-projects-button{
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  padding: 4px 7px;
+  font-size: 10px;
+}
+
+
+
+
+
+
+.contact{
+  margin-bottom: 100px;
+}
+.head{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.body{
+  display: flex;
+  flex-direction: row;
+  margin-top: 50px;
+  gap: 20px;
+}
+.contact .left{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding-left: 20px;
+  width: 50%;
+}
+.contact .left .text{
+  display: flex;
+  text-align: left;
+}
+.email, .phone, .location{
+  display: flex;
+  margin-bottom: 25px;
+}
+.connections img{
+  width: 30px;
+  height: 30px;
+  padding: 10px;
+}
+.email-info{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+.email-info h5, .phone-info h5, .location-info h5{
+  margin:  4px 0px;
+}
+.email img{
+  background-color: rgb(94, 94, 244);
+  border-radius: 10px;
+  margin-right: 10px;
+}
+.phone img{
+  background-color: green;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+.location img{
+  background-color: greenyellow;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+
+.contact .right{
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 50%;
+  border: 1px solid rgb(214, 211, 211);
+  padding: 10px 20px;
+  margin-right: 30px;
+}
+.contact .right label{
+  margin-top: 15px;
+  font-weight: bold;
+}
+.contact .right input, 
+.contact .right textarea{
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid rgb(219, 217, 217);
+  height: 40px;
+  background-color: transparent;
+}
+.contact .right button{
+  background-color: rgb(104, 104, 244);
+  color: white;
+  margin: 30px 20px;
+  padding: 15px 50px;
+  border-radius: 10px;
+
+}
+.contact .right textarea{
+  border-bottom: none;
+  border-right: none;
+  padding: 10px;
+  margin-top: 10px;
+  height: 100px;
+}
+.contact .right input{
+  border-top: none;
+  border-right: none;
+}
+
+
+
+
+
+
+footer{
+  background-color: rgb(46, 7, 46);
+  color: white;
+  padding: 30px 20px;
+}
+footer .profile{
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+footer .profile img{
+  width: 50px;
+}
+footer p{
+  font-size: 18px;
+  color: rgb(203, 199, 199);
+}
+footer i{
+  font-size: 40px;
+  color: black;
+  padding: 5px;
+  margin: 20px 0;
+  background-color: rgb(85, 85, 98);
+  border-radius: 10px;
+  margin-right: 15px;
+}
